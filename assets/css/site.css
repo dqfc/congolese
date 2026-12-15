@@ -8,6 +8,8 @@
 .tourism{--head:var(--green-dark);--accent:var(--green);--wash:#eef6ef}
 .passport{--head:#1b4a99}
 .president{--head:#17305c;--display:Merriweather,Georgia,serif}
+.treasury{--head:#3a2c12;--accent:#7a5510;--wash:#f7f3ea;--display:Merriweather,Georgia,serif}
+.transit{--head:#0d4453;--accent:#0b6577;--wash:#ebf4f6}
 .mfa{--display:Merriweather,Georgia,serif}
 .gateway{--display:Merriweather,Georgia,serif}
 .cap{--head:#0c1420;--wash:#edf0f4;--accent:#1d4b94}
@@ -137,6 +139,7 @@ details>div{padding:16px 18px 2px}
 .post p{font-size:1.12rem}
 .more{margin-top:44px;max-width:780px}
 .portrait{width:100%}
+.seal{width:min(100%,180px);margin:0 auto}
 
 /* Forms */
 form.card{max-width:780px}
