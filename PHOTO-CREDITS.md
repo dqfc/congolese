@@ -12,6 +12,7 @@ Photos come from Wikimedia Commons and were resized or cropped. One image is AI-
 | falls.jpg | Lesotho | Maletsunyanefalls.JPG | BagelBelt | Public domain | https://commons.wikimedia.org/wiki/File:Maletsunyanefalls.JPG |
 | forest.jpg | Republic of the Congo | Navigating through the Black Forest, Nouabalé-Ndoki National Park.jpg | JosepMGracia | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Navigating_through_the_Black_Forest,_Nouabal%C3%A9-Ndoki_National_Park.jpg |
 | gorilla.jpg | Rwanda | Mountain gorilla (Gorilla beringei beringei) female 2.jpg | Charles J. Sharp | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_female_2.jpg |
+| hargeisa.jpg | Somaliland | Hargeisa, 2024.jpg | Mheidegger | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Hargeisa,_2024.jpg |
 | highland.jpg | Lesotho | Lesotho, Drakenberg mountains (50182014816).jpg | Dr. Alexey Yakovlev | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Lesotho,_Drakenberg_mountains_(50182014816).jpg |
 | hikers.jpg | Democratic Republic of the Congo | Virunga National Park (31437399312).jpg | Nina R from Africa | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Virunga_National_Park_(31437399312).jpg |
 | market.jpg | Rwanda | Local market,.jpg | Camilopiz | CC0 | https://commons.wikimedia.org/wiki/File:Local_market,.jpg |
