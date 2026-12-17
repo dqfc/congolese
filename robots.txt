@@ -1,0 +1,3 @@
+User-agent: hi-search
+Disallow: /PHOTO-CREDITS.md
+Disallow: /image-credits.html
